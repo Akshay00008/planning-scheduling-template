@@ -1,0 +1,5 @@
+# When to raise an alert in production.
+otif_drop: 0.05
+parameter_drift: 0.15              # actual vs modelled cycle/changeover time
+override_rate: 0.15
+solve_time_multiplier: 2.0

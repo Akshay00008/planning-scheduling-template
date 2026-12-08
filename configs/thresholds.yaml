@@ -1,0 +1,6 @@
+# Pass/fail bar, agreed in Phase 1. Replace the <...> values.
+hard_constraint_violations: {max: 0}
+otif: {min: <target>}
+optimality_gap: {max: 0.05}
+solve_time_seconds: {max: 300}
+planner_acceptance: {min: 0.80}

@@ -1,0 +1,12 @@
+# Planning problem settings. Fill the <...> values in Phase 1/2.
+horizon_days: 14
+time_bucket_minutes: 15
+freeze_window_hours: 24            # this part of the plan must not move
+solver:
+  name: cp-sat
+  time_limit_seconds: 300
+  seed: 42
+objective_weights:                 # agree the ranking with planners
+  tardiness: 10
+  changeover: 3
+  makespan: 1
